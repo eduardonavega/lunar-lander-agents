@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+worker_config.json
+log_*.txt
