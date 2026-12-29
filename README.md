@@ -18,6 +18,8 @@ Two approaches to landing the Gymnasium `LunarLander-v3` spacecraft with continu
 | Without wind | 96.8% |
 | With wind | 65.2% |
 
+Course reports, in Portuguese: [reactive agent](docs/report-reactive.pt.pdf), [evolutionary agent](docs/report-evolutionary.pt.pdf).
+
 ## Evolutionary algorithm
 
 - Selection: tournament of 3 or 5, or roulette
